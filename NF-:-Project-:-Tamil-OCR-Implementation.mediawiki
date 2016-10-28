@@ -8,7 +8,7 @@
 * Start and End Date:
 * Responsible Stakeholders
 
-== Purpose, Goals and Objectives ==
+== Purpose, Goals and Objectives * ==
 === Main Stakeholders ===
 === Alignment with NF Objectives/Strategy * ===
 === Roles and Responsibilities * ===
