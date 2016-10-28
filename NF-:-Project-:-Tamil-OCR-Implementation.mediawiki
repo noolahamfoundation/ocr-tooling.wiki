@@ -1,0 +1,23 @@
+== Project Summary ==
+* Project Title: 
+* Project Number: 
+* Project Location: 
+* Department/Sector:
+* Implementing Agency and Contribution:
+* Grant Agency and Contribution:
+* Start and End Date:
+* Responsible Stakeholders
+
+== Purpose, Goals and Objectives ==
+=== Main Stakeholders ===
+=== Alignment with NF Objectives/Strategy * ===
+=== Roles and Responsibilities * ===
+== Scope and Activities ==
+=== End Definition of the Project ===
+== KPIs, Reporting and Communications * ==
+== Schedule and Milestones ==
+== Budget * ==
+== Funding Resources * == 
+== Standards and Quality ==
+== Risk Management ==
+== Issue/Change Management ==
