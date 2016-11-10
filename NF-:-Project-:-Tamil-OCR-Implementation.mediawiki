@@ -36,6 +36,7 @@
 == Budget * ==
 == Funding Resources * == 
 *Natkeeran has committed to fund the initial phase.
+*The initial pilot phase provide a stipend of 10 000 Indian Rupees for Thakaval-Uzhavan.
 == Standards and Quality ==
 We don’t control the Google OCR quality.  It has been evaluated as very useful and practical.  It can be assumed that the quality of the pdf provided contributes to the quality.
 
