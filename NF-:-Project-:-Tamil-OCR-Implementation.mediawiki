@@ -34,5 +34,10 @@
 == Budget * ==
 == Funding Resources * == 
 == Standards and Quality ==
+We don’t control the Google OCR quality.  It has been evaluated as very useful and practical.  It can be assumed that the quality of the pdf provided contributes to the quality.
+
 == Risk Management ==
+The load to the noolaham.net server may increase.
+
 == Issue/Change Management ==
+எழுத்துணரியாக்கத் தொழினுட்பங்களையும், தொடர்ந்து அவற்றில் ஏற்படுத்தப்படும் மாற்றங்களையும், [https://github.com/noolahamfoundation/ocr-tooling இந்த github பக்கத்தில்] அவ்வப்போது இற்றைப்படுத்தப்படுகின்றன.
