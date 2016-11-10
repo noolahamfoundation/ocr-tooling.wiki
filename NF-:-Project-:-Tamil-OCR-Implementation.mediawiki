@@ -23,6 +23,8 @@
 
 === Alignment with NF Objectives/Strategy * ===
 === Roles and Responsibilities * ===
+தேவைப்படும் நிரலாக்கங்கள் நற்கீரனால் ஆயப்பட்டு, தகவலுழவனால் செயற்படுத்தப்படுகிறது. ஒவ்வொரு வாரமும் இதனைக் கவனிக்கும், கூகுள் மின்னஞ்சல் குழுவிற்கு ( NF : Project : Tamil OCR Implementation - Working Group thread) செய்திகள் இற்றைப்படுத்தப்படுகின்றன.
+
 == Scope and Activities ==
 * Develop tooling to do OCR implementation using Google OCR engine.
 * The goal is to automate much of the work as possible.
@@ -33,6 +35,7 @@
 == Schedule and Milestones ==
 == Budget * ==
 == Funding Resources * == 
+*Natkeeran has committed to fund the initial phase.
 == Standards and Quality ==
 We don’t control the Google OCR quality.  It has been evaluated as very useful and practical.  It can be assumed that the quality of the pdf provided contributes to the quality.
 
