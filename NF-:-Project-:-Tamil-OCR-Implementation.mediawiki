@@ -24,6 +24,10 @@
 === Alignment with NF Objectives/Strategy * ===
 === Roles and Responsibilities * ===
 == Scope and Activities ==
+* Develop tooling to do OCR implementation using Google OCR engine.
+* The goal is to automate much of the work as possible.
+* Develop input files, execute scripts 
+
 === End Definition of the Project ===
 == KPIs, Reporting and Communications * ==
 == Schedule and Milestones ==
