@@ -65,18 +65,22 @@
 * Phase 1 of this project involves creation of the scripts to do batch ocr.  The scripts must be released to public under FOSS license GPL.
 * Phase 1 of this project aims to ocr 5000 documents
 
-== KPIs, Reporting and Communications * ==
+== KPIs, அறிக்கையிடல், தொடர்பாடல் * ==
 ஒவ்வொரு வாரமும் இதனைக் கவனிக்கும் பணிக் குழுவுக்கு (NF : Project : Tamil OCR Implementation - Working Group மின்னஞ்சல் இழை) செயற்திட்ட நிலை அறிக்கைகள் வழங்கப்படுகின்றன.  இந்த அறிக்கைகளை Staff coordinator மாதாந்த அறிக்கைகளில் தொகுத்து வழிகாட்டுநர் சபைக்கு வழங்குகிறார்..
 
-== Schedule and Milestones ==
-== Budget * ==
-== Funding Resources * == 
+== கால அட்டவணையும் மைல்கற்களும் ==
+* Jan 2016 - Dec 2016
+
+== வரலவுசெலவு * ==
+
+== நிதி வள மூலங்கள் * == 
 *Natkeeran has committed to fund the initial phase.
 *The initial pilot phase provide a stipend of 10 000 Indian Rupees for Thakaval-Uzhavan.
-== Standards and Quality ==
+
+== சீர்தரங்களும் தரக்கட்டுப்பாடும் ==
 We don’t control the Google OCR quality.  It has been evaluated as very useful and practical.  It can be assumed that the quality of the pdf provided contributes to the quality.
 
-== Risk Management ==
+== இடர் மேலாண்மை ==
 The load to the noolaham.net server may increase.
 
 == Issue/Change Management ==
