@@ -56,14 +56,18 @@
 | 
 |}
 
-
-== Scope and Activities ==
+== செயற்பரப்பும் செயற்பாடுகளும் ==
 * Develop tooling to do OCR implementation using Google OCR engine.
 * The goal is to automate much of the work as possible.
 * Develop input files, execute scripts 
 
-=== End Definition of the Project ===
+=== திட்ட முடிவு வரையறை ===
+* Phase 1 of this project involves creation of the scripts to do batch ocr.  The scripts must be released to public under FOSS license GPL.
+* Phase 1 of this project aims to ocr 5000 documents
+
 == KPIs, Reporting and Communications * ==
+ஒவ்வொரு வாரமும் இதனைக் கவனிக்கும் பணிக் குழுவுக்கு (NF : Project : Tamil OCR Implementation - Working Group மின்னஞ்சல் இழை) செயற்திட்ட நிலை அறிக்கைகள் வழங்கப்படுகின்றன.  இந்த அறிக்கைகளை Staff coordinator மாதாந்த அறிக்கைகளில் தொகுத்து வழிகாட்டுநர் சபைக்கு வழங்குகிறார்..
+
 == Schedule and Milestones ==
 == Budget * ==
 == Funding Resources * == 
