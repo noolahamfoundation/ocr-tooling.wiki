@@ -1,29 +1,61 @@
-== Project Summary ==
-* Project Title: 
-* Project Number: 
-* Project Location: 
-* Department/Sector:
-* Implementing Agency and Contribution:
-* Grant Agency and Contribution:
-* Start and End Date:
-* Responsible Stakeholders
+== செயற்திட்டச் சுருக்கம் ==
+* Project Title/செயற்திட்ட தலைப்பு: NF Tamil OCR Implementation / நூ.நி தமிழ் எழுத்துணரியாக்கம் செயற்திட்டம்
+* Project Number/செயற்திட்ட இலக்கம்: 
+* Project Location/செயற்திட்ட இடம்:
+* Department/Sector/செயற்திட்டப் பிரிவு: தொழில்நுட்பம்
+* Implementing Agency and Contribution/நிறைவேற்றும் நிறுவனம் மற்றும் பங்களிப்பு:  நூலக நிறுவனம்
+* Grant Agency and Contribution/நிதியளிக்கும் நிறுவனம் மற்றும் பங்களிப்பு:  நூலக நிறுவனம்
+* Start and End Date/தொடக்க திகதியும் முடிவுத் தொகுதியும்: Jan 2016 - Dec 2016
+* Responsible Stakeholders/முதன்மைப் பங்காளர்கள்:  நூலக நிறுவனம்
 
-== Purpose, Goals and Objectives * ==
-===நோக்கம்===
+== இந்த ஆவணத்தின் வாசகர்கள் ==
 நூலக நிறுவனத்தின் ஊழியர்களுக்கும், தன்னார்வலர்களுக்கும், இந்நிறுவனத்தின் செயற்திட்டங்களில் ஒன்றான, '''நூலக நிறுவன தமிழ் எழுத்துணரியாக்கச் செயலாக்கம் ''' (NF Tamil OCR Implementation) என்ற செயற்திட்டம் பற்றிய அறிமுகத்தை வழங்குவதும், அந்தச் செயற்திட்டத்தை முன்னெடுப்பதற்குத் தேவையான தகவல்களைத் தொகுப்பதும் ஆகும்.  இந்த ஆவணம் தொழினுட்ப அணி, ஊழியர்கள், தன்னார்வலர்கள் ஆகியோருக்கும் பயன்படும்.
 
-===இலக்குகள்===
+== நோக்கங்கள், இலக்குகள் ==
+நூலகத்தின் உள்ளடக்கம் தற்போது pdf வடிவிலேயே உள்ளன.  தமிழில் எழுத்துணரியாக்கம் செய்வதற்கான நுட்பம் கூகிள் ஆவணக api ஊடாகவும், சீறீனீவாசன் உருவாக்கிய [https://github.com/noolahamfoundation/OCR4wikisource OCR4wikisource] சாத்தியமாக்கியது.  இவற்றைப் பயன்படுத்தியும், மேலதிக கருவியாக்கம் ஊடகவும் நூலக உள்ளடக்கத்தை எழுத்துணரியாக்கம் செய்து html வடிவில் பகிர்வதே இந்தச் செயற்திட்டத்தின் நோக்கம் ஆகும்.  எழுத்துணரியாக்கம் உள்ளடக்கத்தை பயனர்கள் இலகுவாகத் தேட, தரவிறக்க, பயன்படுத்த உதவுகின்றது.
 
-===குறிக்கோள்கள்===
+=== முக்கிய பங்கேற்ப்பாளர்கள் ===
+* நூலகப் பயனர்கள்
+* நூலக நுட்பச் செயலாக்கம்
+* நூலக தொடர்பாடல் செயலாக்கம்
+* தமிழ்க் கணிமை ஆர்வலர்கள்
 
-=== Main Stakeholders ===
-*Noolaham.org users
-*NF Technology
-*NF Communications and Outreach
+=== நூலக நிறுவன நோக்கங்கள்/வியூகங்களூடன இணைவு * ===
+எண்ணிம நூலக, ஆவணக உள்ளடக்கத்தை பயனர்களுக்குக் அணுக்கப்படுத்தல் நூலக நிறுவனத்தின் முக்கிய நோக்கங்களில் ஒன்றாகும்.  தேட, தரவிறக்க, பயன்படுத்த எழுத்துணரியாகக்ம் உதவிசெய்து அந்த நோக்கத்தைச் செயற்படுத்த உதவும்.
 
-=== Alignment with NF Objectives/Strategy * ===
-=== Roles and Responsibilities * ===
-தேவைப்படும் நிரலாக்கங்கள் நற்கீரனால் ஆயப்பட்டு, தகவலுழவனால் செயற்படுத்தப்படுகிறது. ஒவ்வொரு வாரமும் இதனைக் கவனிக்கும், கூகுள் மின்னஞ்சல் குழுவிற்கு ( NF : Project : Tamil OCR Implementation - Working Group thread) செய்திகள் இற்றைப்படுத்தப்படுகின்றன.
+=== நடிபங்குகளும் பொறுப்புக்களும் * ===
+{| border="1" cellpadding="5" cellspacing="0" width="100%"
+|-
+| style="background:silver;" width="33%" | நடிபங்கு/Role
+| style="background:silver;" width="33%" | பொறுப்பு/Responsibility 
+| style="background:silver;" width="33%" | அறிக்கையிடல்/Reporting
+|-
+| Staff Coordinator - Gajani (gajani31@gmail.com)
+| அறிக்கையிடல்
+| RB/வழிகாட்டுநர் சபை
+|-
+| Project Manager/Coordinator - Thakaval-Uzhavan (tha.uzhavan@gmail.com)
+| செயற்திட்டத்தை நிறைவேற்றல், மேலாண்மைச் செய்தல், 
+| Staff Coordinator/to RB if required
+|-
+| Project Designer - NF Technology/Natkeeran
+(natkeeran@gmail.com)
+| Project Documentation, Design, Evaluation
+| RB/வழிகாட்டுநர் சபை
+|-
+| Project Oversight - RB/வழிகாட்டுநர் சபை
+| Project Documentation, Design, Evaluation
+| 
+|-
+| Developer/DevOps - Thakaval-Uzhavan (tha.uzhavan@gmail.com), Natkeeran (natkeeran@gmail.com)
+| Preparation of input data files; Preparation of html by executing the scripts; uploading to server, creating wiki page; creating sitemap
+| Project Manager
+|-
+| Subject Matter Experts - Shrinivasan T, Sundar Lakshmanan
+| Provide input/support with regards to Tamil OCR tooling
+| 
+|}
+
 
 == Scope and Activities ==
 * Develop tooling to do OCR implementation using Google OCR engine.
